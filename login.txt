@@ -2,3 +2,4 @@ Login Module
 Username: Enter your username
 Password: Enter your password
 Login functionality implemented
+Validation: Verify username and password before login
